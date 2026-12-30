@@ -1,6 +1,6 @@
 <%- include('./partials/head') %>
-<body>
 
+<body>
     <% if (user) { %>
         <h1>Welcome to the app, <%= user.username %></h1>
         <form action="/auth/signout?_method=DELETE" method="POST">
