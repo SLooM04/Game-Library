@@ -1,0 +1,29 @@
+<%- include('../partials/head') %>
+
+<body>
+    <main>
+        <h1>All Games</h1>
+
+        <% if (games.length === 0) { %>
+            <p>No games yet.</p>
+        <% } %>
+
+        <div class="games">
+            <% games.forEach((game) => { %>
+
+                <div class="game-card">
+                    <img src="<%= game.image %>" alt="<%= game.title %>">
+
+                    <h2><%= game.title %></h2>
+
+                    <p>Category: <%= game.category %></p>
+                    <p>Platform: <%= game.platform %></p>
+                    <p>Release Year: <%= game.releaseYear %></p>
+                </div>
+
+            <% }) %>
+        </div>
+
+    </main>
+</body>
+</html>
