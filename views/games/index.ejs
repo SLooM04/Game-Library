@@ -3,7 +3,9 @@
 <body>
     <main>
         <h1>All Games</h1>
-
+            <% if (user) { %>
+                  <a href="/games/new" class="button">Add Game</a>
+            <% } %>
         <% if (games.length === 0) { %>
             <p>No games yet.</p>
         <% } %>

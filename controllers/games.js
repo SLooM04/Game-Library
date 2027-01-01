@@ -8,4 +8,8 @@ const index = async (req, res) => {
     })
 }
 
-module.exports = { index }
+const showNewForm = (req, res) => {
+    res.render('games/new.ejs')
+}
+
+module.exports = { index, showNewForm }

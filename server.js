@@ -49,7 +49,7 @@ app.post('/auth/signin', authCtrl.signIn)
 app.delete('/auth/signout', authCtrl.signOut)
 app.get('/dashboard', isSignedIn, authCtrl.showDashboard)
 app.get('/games', gamesCtrl.index)
-
+app.get('/games/new', isSignedIn, gamesCtrl.showNewForm)
 
 // ------------ SERVER LISTENING ------------- //
 // Set the port from environment variable or default to 3000
